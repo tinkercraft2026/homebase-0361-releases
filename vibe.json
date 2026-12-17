@@ -6,13 +6,13 @@
     "android",
     "ios_pwa"
   ],
-  "version": "1.0.0",
-  "versionCode": 1,
+  "version": "1.0.1",
+  "versionCode": 2,
   "category": "family",
   "price": "Free",
-  "description": "HomeBase is a family walkie-talkie without the noise: join one private family room with a 6-character code and tap big friendly buttons to send pings like On my way or Dinner time, with a live list of who's home. Full standalone native Andr",
+  "description": "HomeBase is a sunny family hub with one-tap pings (On my way, Dinner time, Come here, All done) and a giant hold-to-talk button that broadcasts your voice live to everyone in the family room, with live presence and a one-person-at-a-time ta",
   "distribution": "private_release_gated",
-  "releaseTag": "v1.0.0",
+  "releaseTag": "v1.0.1",
   "binaryName": "homebase-0361.apk",
   "pricing": "Free",
   "networkAllow": [
@@ -25,10 +25,12 @@
     "screenshots/4.png",
     "screenshots/5.png"
   ],
-  "kidSafe": true,
-  "audience": "kid_safe",
+  "kidSafe": false,
+  "audience": "general",
+  "notKidSafe": true,
   "capabilities": {
-    "storage": true
+    "storage": true,
+    "microphone": true
   },
   "ownerPrivyIdSha256": "3bf850fc81ee6304de2840737f4ed165e2752a9bd4200bc33799b83540ed088c"
 }
