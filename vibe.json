@@ -1,18 +1,18 @@
 {
-  "name": "HomeBase",
+  "name": "Best Blocks",
   "slug": "homebase-0361",
   "appType": "native_apk",
   "platforms": [
     "android",
     "ios_pwa"
   ],
-  "version": "1.0.2",
-  "versionCode": 3,
+  "version": "1.0.3",
+  "versionCode": 4,
   "category": "family",
   "price": "Free",
-  "description": "HomeBase is a family walkie-talkie and quick-ping board: hold the giant TALK button to send live voice to everyone in your family room, tap big one-tap pings like Dinner time or On my way, and see who's on air with live talking chips. Full ",
+  "description": "Best Blocks is a fast multiplayer falling-block battle: clear lines to send garbage rows to rivals and be the last stack standing. Full standalone native Android & iOS PWA app.",
   "distribution": "private_release_gated",
-  "releaseTag": "v1.0.2",
+  "releaseTag": "v1.0.3",
   "binaryName": "homebase-0361.apk",
   "pricing": "Free",
   "networkAllow": [
@@ -25,12 +25,10 @@
     "screenshots/4.png",
     "screenshots/5.png"
   ],
-  "kidSafe": false,
-  "audience": "general",
-  "notKidSafe": true,
+  "kidSafe": true,
+  "audience": "kid_safe",
   "capabilities": {
-    "storage": true,
-    "microphone": true
+    "storage": true
   },
   "ownerPrivyIdSha256": "3bf850fc81ee6304de2840737f4ed165e2752a9bd4200bc33799b83540ed088c"
 }
